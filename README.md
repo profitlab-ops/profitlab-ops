@@ -1,4 +1,4 @@
-# ProfitLab
+# Small Patches
 
 Small, checked contributions to open-source projects.
 
